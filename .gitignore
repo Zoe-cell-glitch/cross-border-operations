@@ -1,0 +1,5 @@
+﻿server-error.log
+
+# Deployment files
+.DS_Store
+Thumbs.db
